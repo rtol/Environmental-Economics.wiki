@@ -6,3 +6,5 @@ Slides for 11x2 hour lecture at senior undergraduate level
 ![https://github.com/rtol/Environmental-Economics/blob/master/EE4%20Valuation%20purpose.pptx](Purpose of valuation)
 ![https://github.com/rtol/Environmental-Economics/blob/master/EE5%20Revealed%20preferences.pptx](Revealed preferences)
 ![https://github.com/rtol/Environmental-Economics/blob/master/EE6%20Stated%20preferences.pptx](Stated preferences)
+
+[History](https://github.com/rtol/Environmental-Economics/blob/master/EE0%20History.pptx)

@@ -4,7 +4,7 @@ Undergraduate textbook, not particularly technical.
 [Kolstad (2012), Intermediate Environmental Economics](https://www.amazon.co.uk/INTERMEDIATE-ENVIRONMENTAL-ECONOMICS-Charles-Kolstad/dp/0198091788/); see also the [international edition](https://www.amazon.co.uk/Intermediate-Environmental-Economics-Charles-Kolstad/dp/0199732655/)
 This book is suited for advanced undergraduates and master's.
 
-[Perman et al. (2011), Natural Resource and Environmental Economics](https://www.amazon.co.uk/Natural-Resource-Environmental-Economics-Perman/dp/0321417534/)
+[Perman et al. (2011), Natural Resource and Environmental Economics](https://www.amazon.co.uk/Natural-Resource-Environmental-Economics-Perman/dp/0321417534/) Comprehensive textbook with more material than can be covered in a term. The main text is suited for undergraduates, the appendices for master's.
 
 [Phaneuf and Requate (2016), A Course in Environmental Economics](https://www.amazon.co.uk/Course-Environmental-Economics-Theory-Practice/dp/052117869X/)
 This is technically the most advanced of the textbooks, suited for graduate courses only.

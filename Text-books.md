@@ -1,0 +1,1 @@
+[https://www.amazon.co.uk/Natural-Resource-Environmental-Economics-Perman/dp/0321417534/](Perman)

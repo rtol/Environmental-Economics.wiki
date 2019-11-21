@@ -5,6 +5,7 @@
 [Perman et al. (2011), Natural Resource and Environmental Economics](https://www.amazon.co.uk/Natural-Resource-Environmental-Economics-Perman/dp/0321417534/)
 
 [Phaneuf and Requate (2016), A Course in Environmental Economics](https://www.amazon.co.uk/Course-Environmental-Economics-Theory-Practice/dp/052117869X/)
+_This is _
 
 [Tietenberg and Lewis (2018), Environmental and Natural Resource Economics](https://www.amazon.co.uk/Environmental-Natural-Resource-Economics-Tietenberg/dp/1138632309/). Also separately available as [Environmental Economics](https://www.amazon.co.uk/Environmental-Economics-Essentials-Tom-Tietenberg/dp/0367280337) and [Natural Resource Economics](https://www.amazon.co.uk/Natural-Resource-Economics-Tom-Tietenberg/dp/0367280345/). A [more policy-oriented version](https://www.amazon.co.uk/Environmental-Economics-Policy-Lynne-Lewis/dp/1138587591/) is available too.
 

@@ -1,1 +1,1 @@
-Welcome to the Environmental-Economics wiki!
+Teaching is a lonesome business. Direct colleagues teach too, but different things, so there is only so much you can learn from them. Teaching materials are mostly private, so there are no economies of scale. This wiki is meant to change that.

@@ -1,3 +1,3 @@
-[Money growing on trees](https://ideas.repec.org/p/wil/wileco/2019-09.html)
+[Money growing on trees](https://ideas.repec.org/p/wil/wileco/2019-09.html) This game explores payments for ecosystem services programs; climate change; tropical deforestation; cost-effectiveness; additionality; contract fraud and enforcement; and community resource management.
 
 The [Paper river](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.580.7368&rep=rep1&type=pdf) demonstrates externalities and the Coase Theorem.

@@ -1,7 +1,13 @@
+[Hanley, Shogren and White (2013), Introduction to Environmental Economics](https://www.amazon.co.uk/Introduction-Environmental-Economics-Nick-Hanley/dp/0198737238/)
+Undergraduate textbook, not particularly technical.
+
+[Hanley, Shogren and White (2007), Environmental Economics in Theory and Practice](https://www.amazon.co.uk/Environmental-Economics-Practice-Nick-Hanley/dp/033397137X/)
+This book is suited for advanced undergraduates and master's.
+
 [Kolstad (2010), Environmental Economics](https://www.amazon.co.uk/Environmental-Economics-Charles-D-Kolstad/dp/0199732647/)
 Undergraduate textbook, not particularly technical.
 
-[Kolstad (2012), Intermediate Environmental Economics](https://www.amazon.co.uk/INTERMEDIATE-ENVIRONMENTAL-ECONOMICS-Charles-Kolstad/dp/0198091788/); see also the [international edition](https://www.amazon.co.uk/Intermediate-Environmental-Economics-Charles-Kolstad/dp/0199732655/)
+[Kolstad (2012), Intermediate Environmental Economics](https://www.amazon.co.uk/INTERMEDIATE-ENVIRONMENTAL-ECONOMICS-Charles-Kolstad/dp/0198091788/); see also the [international edition](https://www.amazon.co.uk/Intermediate-Environmental-Economics-Charles-Kolstad/dp/0199732655/).
 This book is suited for advanced undergraduates and master's.
 
 [Perman et al. (2011), Natural Resource and Environmental Economics](https://www.amazon.co.uk/Natural-Resource-Environmental-Economics-Perman/dp/0321417534/) Comprehensive textbook with more material than can be covered in a term. The main text is suited for undergraduates, the appendices for master's.

@@ -1,0 +1,1 @@
+[Richard Tol's bot on climate economics](https://snatchbot.me/webchat?botID=18782)

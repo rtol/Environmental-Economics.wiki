@@ -7,4 +7,5 @@ Marginal Revolution University on
 * [Public goods](https://www.youtube.com/watch?v=hA2z-X31IvI)
 * [Coase Theorem](https://www.youtube.com/watch?v=00HPak2RLlQ)
 * [Direct regulation](https://www.youtube.com/watch?v=gRolVmFOk1U)
-* [Tradable permits](https://www.youtube.com/watch?v=oAuPT_wiFgc)
+* [Tradable permits](https://www.youtube.com/watch?v=9tUb3MDrgEc)
+* [Tradable permits, continued](https://www.youtube.com/watch?v=oAuPT_wiFgc)

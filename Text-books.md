@@ -13,7 +13,13 @@
 
 [Kolstad (2010), Environmental Economics](https://www.amazon.co.uk/Environmental-Economics-Charles-D-Kolstad/dp/0199732647/)
 
+[Pearce and Turner (1990), Economics of Natural Resources and the Environment](https://www.amazon.co.uk/Economics-Environment-Signalling-Incentives-Approach/dp/1864482575/)
+
 [Tietenberg and Lewis (2018), Environmental and Natural Resource Economics](https://www.amazon.co.uk/Environmental-Natural-Resource-Economics-Tietenberg/dp/1138632309/). Also separately available as [Environmental Economics](https://www.amazon.co.uk/Environmental-Economics-Essentials-Tom-Tietenberg/dp/0367280337) and [Natural Resource Economics](https://www.amazon.co.uk/Natural-Resource-Economics-Tom-Tietenberg/dp/0367280345/). A [more policy-oriented version](https://www.amazon.co.uk/Environmental-Economics-Policy-Lynne-Lewis/dp/1138587591/) is available too.
+
+[Turner, Pearce and Bateman (1993) Environmental Economics](https://www.amazon.co.uk/Environmental-Economics-Prof-Kerry-Turner/dp/0801848636/)
+
+[Wills (1997), Economics and the Environment](https://www.amazon.co.uk/Economics-Environment-Signalling-Incentives-Approach/dp/1864482575/)
 
 ### Advanced undergraduate, master's
 [Hanley, Shogren and White (2007), Environmental Economics in Theory and Practice](https://www.amazon.co.uk/Environmental-Economics-Practice-Nick-Hanley/dp/033397137X/)

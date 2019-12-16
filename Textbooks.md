@@ -25,8 +25,10 @@
 ### Master's, PhD
 [Phaneuf and Requate (2016), A Course in Environmental Economics](https://www.amazon.co.uk/Course-Environmental-Economics-Theory-Practice/dp/052117869X/)
 
-###Heterodox
+### Heterodox
 [Harris and Roach (2017), Environmental and Natural Resource Economics -- A Contemporary Approach](https://www.amazon.co.uk/Environmental-Natural-Resource-Economics-Contemporary/dp/1138659479/)
 
-####Economics for non-economists
+### Economics for non-economists
 [Endres and Radke (2012), Economics for Environmental Studies](https://www.amazon.co.uk/Economics-Environmental-Studies-Strategic-Macroeconomics/dp/364231192X/)
+
+[Hodge (1995), Environmental Economics](https://www.amazon.co.uk/Environmental-Economics-Individual-Incentives-Choices/dp/033357771X/)

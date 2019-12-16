@@ -1,4 +1,6 @@
 ### Undergraduate, not technical
+[Goodstein and Polasky (2014), Economics and the Environment](https://www.amazon.co.uk/gp/product/1118539729/)
+
 [Hanley, Shogren and White (2013), Introduction to Environmental Economics](https://www.amazon.co.uk/Introduction-Environmental-Economics-Nick-Hanley/dp/0198737238/)
 
 [Kolstad (2010), Environmental Economics](https://www.amazon.co.uk/Environmental-Economics-Charles-D-Kolstad/dp/0199732647/)

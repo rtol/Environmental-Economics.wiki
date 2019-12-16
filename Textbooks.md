@@ -1,4 +1,8 @@
 ### Undergraduate, not technical
+[Anderson (2019), Environmental Economics and Natural Resource Management](https://www.amazon.co.uk/Environmental-Economics-Natural-Resource-Management/dp/0815359020/)
+
+[Field and Field (2016), Environmental Economics -- An Introdution](https://www.amazon.co.uk/Environmental-Economics-Barry-Field/dp/0078021898/)
+
 [Goodstein and Polasky (2014), Economics and the Environment](https://www.amazon.co.uk/gp/product/1118539729/)
 
 [Hanley, Shogren and White (2013), Introduction to Environmental Economics](https://www.amazon.co.uk/Introduction-Environmental-Economics-Nick-Hanley/dp/0198737238/)

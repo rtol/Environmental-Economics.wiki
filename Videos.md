@@ -14,7 +14,11 @@
 [Environmental economics (Richard Tol)](https://www.youtube.com/watch?v=rB5578bqhJk)
 
 ### Social choice
+[Naturalism (Richard Tol)]9https://www.youtube.com/watch?v=qH2PwFnb-7M)
+
 [Libertarianism (Richard Tol)](https://www.youtube.com/watch?v=4P6p-ETfXo4)
+
+[Utilitarianism (Richard Tol)](https://www.youtube.com/watch?v=1c7lUYpjjKw)
 
 [Externalities (Marginal Revolution University)](https://www.youtube.com/watch?v=CpVf11f09Pk)
 

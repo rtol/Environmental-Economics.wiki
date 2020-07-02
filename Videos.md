@@ -1,6 +1,8 @@
 ## Short videos
 [A very short introduction (Steven Smith)](https://www.youtube.com/watch?v=_VShdCUG3yU)
 
+[Libertarianism (Richard Tol)](https://www.youtube.com/watch?v=4P6p-ETfXo4)
+
 [Externalities (Marginal Revolution University)](https://www.youtube.com/watch?v=CpVf11f09Pk)
 
 [Public goods (Marginal Revolution University)](https://www.youtube.com/watch?v=hA2z-X31IvI)

@@ -14,7 +14,7 @@
 [Environmental economics (Richard Tol)](https://www.youtube.com/watch?v=rB5578bqhJk)
 
 ### Social choice
-[Naturalism (Richard Tol)]9https://www.youtube.com/watch?v=qH2PwFnb-7M)
+[Naturalism (Richard Tol)](https://www.youtube.com/watch?v=qH2PwFnb-7M)
 
 [Libertarianism (Richard Tol)](https://www.youtube.com/watch?v=4P6p-ETfXo4)
 

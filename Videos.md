@@ -20,7 +20,7 @@
 
 [Utilitarianism (Richard Tol)](https://www.youtube.com/watch?v=1c7lUYpjjKw)
 
-[Externalities (Marginal Revolution University)](https://www.youtube.com/watch?v=CpVf11f09Pk)
+[Externalities and Pigou taxes (Marginal Revolution University)](https://www.youtube.com/watch?v=CpVf11f09Pk)
 
 [Public goods (Marginal Revolution University)](https://www.youtube.com/watch?v=hA2z-X31IvI)
 

@@ -3,6 +3,16 @@
 ### Introduction
 [A very short introduction (Steven Smith)](https://www.youtube.com/watch?v=_VShdCUG3yU)
 
+[State of the environment (Richard Tol)](https://www.youtube.com/watch?v=HJ1h0QBlsls)
+
+[Environmental economics before Adam Smith (Richard Tol)](https://www.youtube.com/watch?v=9oRaMLHvkyI)
+
+[Classical views on environmental economics (Richard Tol)](https://www.youtube.com/watch?v=L52CQhqVYqw)
+
+[Neoclassical views on environmental economics (Richard Tol)](https://www.youtube.com/watch?v=oDmdQTkDdnc)
+
+[Environmental economics (Richard Tol)](https://www.youtube.com/watch?v=rB5578bqhJk)
+
 ### Social choice
 [Libertarianism (Richard Tol)](https://www.youtube.com/watch?v=4P6p-ETfXo4)
 

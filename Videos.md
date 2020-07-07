@@ -30,6 +30,8 @@
 
 [Three pillars of sustainability (Richard Tol)](https://www.youtube.com/watch?v=1w1UaBaPP0E)
 
+[Pareto optimality, exchange economy (Richard Tol)](https://www.youtube.com/watch?v=r-pi7Ohndns)
+
 [Externalities and Pigou taxes (Marginal Revolution University)](https://www.youtube.com/watch?v=CpVf11f09Pk)
 
 [Public goods (Marginal Revolution University)](https://www.youtube.com/watch?v=hA2z-X31IvI)

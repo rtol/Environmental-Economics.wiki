@@ -1,1 +1,1 @@
-Richard Tol's lecture notes
+[Richard Tol's lecture notes](https://github.com/rtol/Environmental-Economics/blob/master/LectureNotes.pdf)

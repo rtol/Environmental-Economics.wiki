@@ -38,6 +38,8 @@
 
 [Public goods (Marginal Revolution University)](https://www.youtube.com/watch?v=hA2z-X31IvI)
 
+[Public goods (Nick Huntington-Klein)](https://www.youtube.com/watch?v=gWnLI187a_A)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

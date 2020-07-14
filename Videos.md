@@ -32,6 +32,8 @@
 
 [Pareto optimality, exchange economy (Richard Tol)](https://www.youtube.com/watch?v=r-pi7Ohndns)
 
+[Pareto optimality, market economy (Richard Tol)](https://www.youtube.com/watch?v=Vf5Gn1IaB38)
+
 [Externalities and Pigou taxes (Marginal Revolution University)](https://www.youtube.com/watch?v=CpVf11f09Pk)
 
 [Externalities (Nick Huntington-Klein)](https://www.youtube.com/watch?v=ZrMz5IDqLsc)

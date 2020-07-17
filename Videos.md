@@ -44,6 +44,8 @@
 
 [Public goods (Nick Huntington-Klein)](https://www.youtube.com/watch?v=gWnLI187a_A)
 
+[Property rights (Richard Tol)](https://www.youtube.com/watch?v=kk1fAjKCBAE)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

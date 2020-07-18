@@ -46,6 +46,8 @@
 
 [Property rights (Richard Tol)](https://www.youtube.com/watch?v=kk1fAjKCBAE)
 
+[Providing public goods (Richard Tol)](https://www.youtube.com/watch?v=Z-oKHueImw0)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

@@ -48,6 +48,10 @@
 
 [Providing public goods (Richard Tol)](https://www.youtube.com/watch?v=Z-oKHueImw0)
 
+[Efficient flow pollution (Richard Tol)](https://www.youtube.com/watch?v=oeR0OudsqBY)
+
+[Efficient stock pollution (Richard Tol)](https://www.youtube.com/watch?v=pCR7t7gXw7A)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

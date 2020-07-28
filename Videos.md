@@ -52,6 +52,8 @@
 
 [Efficient stock pollution (Richard Tol)](https://www.youtube.com/watch?v=pCR7t7gXw7A)
 
+[Alternatives to cost-benefit analysis (Richard Tol)](https://www.youtube.com/watch?v=rqYfYoVClNA)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

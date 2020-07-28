@@ -54,6 +54,8 @@
 
 [Alternatives to cost-benefit analysis (Richard Tol)](https://www.youtube.com/watch?v=rqYfYoVClNA)
 
+[Precautionary principle (Andrew Maynard)](https://www.youtube.com/watch?v=3RC7EGDtOYM)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

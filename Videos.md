@@ -56,6 +56,8 @@
 
 [Precautionary principle (Andrew Maynard)](https://www.youtube.com/watch?v=3RC7EGDtOYM)
 
+[Cost-benefit analysis (Econ+Dal)](https://www.youtube.com/watch?v=Su81VxqNklY)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

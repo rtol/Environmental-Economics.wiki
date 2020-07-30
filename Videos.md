@@ -61,6 +61,8 @@
 ### Valuation
 [History of value (Richard Tol)](https://www.youtube.com/watch?v=FQQLLOGhCpw)
 
+[Neo-classical value (Richard Tol)](https://www.youtube.com/watch?v=2CCUyCqlxw4)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

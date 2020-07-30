@@ -58,6 +58,9 @@
 
 [Cost-benefit analysis (Econ+Dal)](https://www.youtube.com/watch?v=Su81VxqNklY)
 
+### Valuation
+[History of value (Richard Tol)](https://www.youtube.com/watch?v=FQQLLOGhCpw)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

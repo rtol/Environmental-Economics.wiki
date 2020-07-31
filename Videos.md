@@ -63,6 +63,8 @@
 
 [Neo-classical value (Richard Tol)](https://www.youtube.com/watch?v=2CCUyCqlxw4)
 
+[Types of value (Richard Tol)](https://www.youtube.com/watch?v=3IDCQ8dZEUE)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

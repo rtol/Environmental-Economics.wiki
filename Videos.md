@@ -67,6 +67,8 @@
 
 [Why value the environment? Cost-benefit analysis and taxation (Richard Tol)](https://www.youtube.com/watch?v=MkmM_gLnQTQ)
 
+[Why value the environment? Compensation (Richard Tol)](https://www.youtube.com/watch?v=9ehQN-DL7Hs)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

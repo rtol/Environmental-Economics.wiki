@@ -65,6 +65,8 @@
 
 [Types of value (Richard Tol)](https://www.youtube.com/watch?v=3IDCQ8dZEUE)
 
+[Why value the environment? Cost-benefit analysis and taxation (Richard Tol)](https://www.youtube.com/watch?v=MkmM_gLnQTQ)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

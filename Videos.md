@@ -30,6 +30,8 @@
 
 [Strong sustainability (Richard Tol)](https://www.youtube.com/watch?v=9abzGpegPGM)
 
+[Sustainability (Explainity)](https://www.youtube.com/watch?v=_5r4loXPyx8)
+
 [Three pillars of sustainability (Richard Tol)](https://www.youtube.com/watch?v=1w1UaBaPP0E)
 
 [Pareto optimality, exchange economy (Richard Tol)](https://www.youtube.com/watch?v=r-pi7Ohndns)

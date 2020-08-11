@@ -34,6 +34,8 @@
 
 [Three pillars of sustainability (Richard Tol)](https://www.youtube.com/watch?v=1w1UaBaPP0E)
 
+[Sustainability (Christian Weisser)](https://www.youtube.com/watch?v=rmQby7adocM)
+
 [Pareto optimality, exchange economy (Richard Tol)](https://www.youtube.com/watch?v=r-pi7Ohndns)
 
 [Pareto optimality, market economy (Richard Tol)](https://www.youtube.com/watch?v=Vf5Gn1IaB38)

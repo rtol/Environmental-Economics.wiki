@@ -13,6 +13,8 @@
 
 [Environmental economics (Richard Tol)](https://www.youtube.com/watch?v=rB5578bqhJk)
 
+[Environmental policy (Gina McCarthy)](https://www.youtube.com/watch?v=-dO2yn1Qfx0)
+
 ### Social choice
 [Naturalism (Richard Tol)](https://www.youtube.com/watch?v=qH2PwFnb-7M)
 

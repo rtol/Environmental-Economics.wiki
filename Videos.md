@@ -50,6 +50,8 @@
 
 [Public goods (Nick Huntington-Klein)](https://www.youtube.com/watch?v=gWnLI187a_A)
 
+[Public goods (Conservation Strategy Fund)](https://www.youtube.com/watch?v=E1v5eRs0_fw)
+
 [Property rights (Richard Tol)](https://www.youtube.com/watch?v=kk1fAjKCBAE)
 
 [Providing public goods (Richard Tol)](https://www.youtube.com/watch?v=Z-oKHueImw0)

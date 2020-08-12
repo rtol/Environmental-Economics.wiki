@@ -42,6 +42,8 @@
 
 [Externalities (Nick Huntington-Klein)](https://www.youtube.com/watch?v=ZrMz5IDqLsc)
 
+[Externalities and Pigou taxes (Jacob Clifford)](https://www.youtube.com/watch?v=ha-ssoI6S0Q)
+
 [Externalities and Pigou taxes (Marginal Revolution University)](https://www.youtube.com/watch?v=CpVf11f09Pk)
 
 [Externalities and Pigou taxes (Richard Tol)](https://www.youtube.com/watch?v=XeaQDAtAIgE)

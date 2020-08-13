@@ -81,6 +81,8 @@
 
 [Revealed preference methods (Richard Tol)](https://www.youtube.com/watch?v=b2zdxqdQVPY)
 
+[Market-based valuation (Conservation Strategy Fund)](https://www.youtube.com/watch?v=M0ZdV5WU5K4)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

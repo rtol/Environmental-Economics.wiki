@@ -87,6 +87,8 @@
 
 [Market-based valuation (Conservation Strategy Fund)](https://www.youtube.com/watch?v=M0ZdV5WU5K4)
 
+[Replacement costs (Conservation Strategy Fund)](https://www.youtube.com/watch?&v=iTW05vFILXY)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

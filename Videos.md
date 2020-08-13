@@ -79,6 +79,8 @@
 
 [Why value the environment? Compensation (Richard Tol)](https://www.youtube.com/watch?v=9ehQN-DL7Hs)
 
+[Revealed preference methods (Richard Tol)](https://www.youtube.com/watch?v=b2zdxqdQVPY)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

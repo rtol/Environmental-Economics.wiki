@@ -89,6 +89,10 @@
 
 [Replacement costs (Conservation Strategy Fund)](https://www.youtube.com/watch?&v=iTW05vFILXY)
 
+[Avoided costs (Conservation Strategy Fund)](https://www.youtube.com/watch?v=hOX6WrR79Ao)
+
+[Defensive expenditure (Richard Tol)](https://www.youtube.com/watch?v=CcylnZFqgi4)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

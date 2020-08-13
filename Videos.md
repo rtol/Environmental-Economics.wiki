@@ -79,6 +79,8 @@
 
 [Why value the environment? Compensation (Richard Tol)](https://www.youtube.com/watch?v=9ehQN-DL7Hs)
 
+[Valuation (Conservation Strategy Fund)](https://www.youtube.com/watch?v=0CHIs9dLvxA)
+
 [Revealed preference methods (Richard Tol)](https://www.youtube.com/watch?v=b2zdxqdQVPY)
 
 [Market-based valuation (Conservation Strategy Fund)](https://www.youtube.com/watch?v=M0ZdV5WU5K4)

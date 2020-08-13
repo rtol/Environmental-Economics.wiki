@@ -75,11 +75,13 @@
 
 [Types of value (Richard Tol)](https://www.youtube.com/watch?v=3IDCQ8dZEUE)
 
+[Types of value (Conservation Strategy Fund)](https://www.youtube.com/watch?v=q8AZHtF2f50)
+
 [Why value the environment? Cost-benefit analysis and taxation (Richard Tol)](https://www.youtube.com/watch?v=MkmM_gLnQTQ)
 
 [Why value the environment? Compensation (Richard Tol)](https://www.youtube.com/watch?v=9ehQN-DL7Hs)
 
-[Valuation (Conservation Strategy Fund)](https://www.youtube.com/watch?v=0CHIs9dLvxA)
+[Why value the environment? (Conservation Strategy Fund)](https://www.youtube.com/watch?v=0CHIs9dLvxA)
 
 [Revealed preference methods (Richard Tol)](https://www.youtube.com/watch?v=b2zdxqdQVPY)
 

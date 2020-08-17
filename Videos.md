@@ -93,6 +93,8 @@
 
 [Defensive expenditure (Richard Tol)](https://www.youtube.com/watch?v=CcylnZFqgi4)
 
+[Travel cost method (Richard Tol)](https://www.youtube.com/watch?v=shUkXM1CR5E)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

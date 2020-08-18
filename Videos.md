@@ -95,6 +95,9 @@
 
 [Travel cost method (Richard Tol)](https://www.youtube.com/watch?v=shUkXM1CR5E)
 
+
+[Random utility models (Richard Tol)](https://www.youtube.com/watch?v=tSJ2Qdaramc)
+
 [Hedonic pricing (Richard Tol)](https://www.youtube.com/watch?v=k9k1lJSpeDk)
 
 ### Policy instruments

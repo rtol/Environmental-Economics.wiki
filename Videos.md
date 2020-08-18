@@ -95,10 +95,13 @@
 
 [Travel cost method (Richard Tol)](https://www.youtube.com/watch?v=shUkXM1CR5E)
 
+[Travel cost method (Conservation Strategy Fund)](https://www.youtube.com/watch?v=AjcQpzIBu1I)
 
 [Random utility models (Richard Tol)](https://www.youtube.com/watch?v=tSJ2Qdaramc)
 
 [Hedonic pricing (Richard Tol)](https://www.youtube.com/watch?v=k9k1lJSpeDk)
+
+[Hedonic pricing (Conservation Strategy Fund)](https://www.youtube.com/watch?v=LkXVCQam5kw)
 
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)

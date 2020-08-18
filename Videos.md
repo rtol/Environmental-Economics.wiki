@@ -95,6 +95,8 @@
 
 [Travel cost method (Richard Tol)](https://www.youtube.com/watch?v=shUkXM1CR5E)
 
+[Hedonic pricing (Richard Tol)](https://www.youtube.com/watch?v=k9k1lJSpeDk)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

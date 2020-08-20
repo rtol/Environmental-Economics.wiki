@@ -105,6 +105,8 @@
 
 [Principles of stated preference methods for environmental valuation (Richard Tol)](https://www.youtube.com/watch?v=CP9UG2HJdCg)
 
+[Contingent valuation study design (Richard Tol)](https://www.youtube.com/watch?v=E1c88NfA8vk)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

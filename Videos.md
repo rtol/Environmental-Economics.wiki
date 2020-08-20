@@ -103,6 +103,8 @@
 
 [Hedonic pricing (Conservation Strategy Fund)](https://www.youtube.com/watch?v=LkXVCQam5kw)
 
+[Principles of stated preference methods for environmental valuation (Richard Tol)](https://www.youtube.com/watch?v=CP9UG2HJdCg)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

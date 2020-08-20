@@ -107,6 +107,8 @@
 
 [Contingent valuation study design (Richard Tol)](https://www.youtube.com/watch?v=E1c88NfA8vk)
 
+[Valuing Stonehenge (Richard Tol)](https://www.youtube.com/watch?v=CyPIvuz8bG4)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

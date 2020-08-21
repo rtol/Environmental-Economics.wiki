@@ -109,6 +109,8 @@
 
 [Valuing Stonehenge (Richard Tol)](https://www.youtube.com/watch?v=CyPIvuz8bG4)
 
+[Potential problems with contingent valuation (Richard Tol)](https://www.youtube.com/watch?v=qP_eUmLkBoU)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

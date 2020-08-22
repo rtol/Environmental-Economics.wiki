@@ -113,6 +113,8 @@
 
 [Contingent choice (Richard Tol)](https://www.youtube.com/watch?v=R_IvN5Bkl84)
 
+[Valuing carbon offsets (Richard Tol)](https://www.youtube.com/watch?v=mSyKCm2_rzY)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

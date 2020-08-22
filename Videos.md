@@ -111,6 +111,8 @@
 
 [Potential problems with contingent valuation (Richard Tol)](https://www.youtube.com/watch?v=qP_eUmLkBoU)
 
+[Contingent choice (Richard Tol)](https://www.youtube.com/watch?v=R_IvN5Bkl84)
+
 ### Policy instruments
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 

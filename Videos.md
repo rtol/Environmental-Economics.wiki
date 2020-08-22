@@ -105,13 +105,17 @@
 
 [Principles of stated preference methods for environmental valuation (Richard Tol)](https://www.youtube.com/watch?v=CP9UG2HJdCg)
 
-[Contingent valuation study design (Richard Tol)](https://www.youtube.com/watch?v=E1c88NfA8vk)
+[Contingent valuation (Richard Tol)](https://www.youtube.com/watch?v=E1c88NfA8vk)
+
+[Contingent valuation (Conservation Strategy Fund)](https://www.youtube.com/watch?v=__xzmIG4L8s)
 
 [Valuing Stonehenge (Richard Tol)](https://www.youtube.com/watch?v=CyPIvuz8bG4)
 
 [Potential problems with contingent valuation (Richard Tol)](https://www.youtube.com/watch?v=qP_eUmLkBoU)
 
 [Contingent choice (Richard Tol)](https://www.youtube.com/watch?v=R_IvN5Bkl84)
+
+[Contingent choice (Conservation Strategy Fund)](https://www.youtube.com/watch?v=txScPIsxyCM)
 
 [Valuing carbon offsets (Richard Tol)](https://www.youtube.com/watch?v=mSyKCm2_rzY)
 

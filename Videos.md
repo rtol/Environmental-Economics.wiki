@@ -120,6 +120,8 @@
 [Valuing carbon offsets (Richard Tol)](https://www.youtube.com/watch?v=mSyKCm2_rzY)
 
 ### Policy instruments
+[Introduction to policy instruments (Richard Tol)](https://www.youtube.com/watch?v=LgUHZFuHIGA)
+
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 
 [Coase Theorem (Marginal Revolution University)](https://www.youtube.com/watch?v=00HPak2RLlQ)

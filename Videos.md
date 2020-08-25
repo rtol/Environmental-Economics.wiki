@@ -124,6 +124,8 @@
 
 [Direct regulation (Marginal Revolution University)](https://www.youtube.com/watch?v=gRolVmFOk1U)
 
+[Direct regulation (Richard Tol)](https://www.youtube.com/watch?v=DcvPoujRiMQ)
+
 [Coase Theorem (Marginal Revolution University)](https://www.youtube.com/watch?v=00HPak2RLlQ)
 
 [Tradable permits (Marginal Revolution University)](https://www.youtube.com/watch?v=9tUb3MDrgEc)

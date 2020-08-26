@@ -128,6 +128,8 @@
 
 [Coase Theorem (Marginal Revolution University)](https://www.youtube.com/watch?v=00HPak2RLlQ)
 
+[Coasian bargaining over externalities (Richard Tol))](https://www.youtube.com/watch?v=53KlDZI-zt4)
+
 [Tradable permits (Marginal Revolution University)](https://www.youtube.com/watch?v=9tUb3MDrgEc)
 
 [Tradable permits, continued (Marginal Revolution University)](https://www.youtube.com/watch?v=oAuPT_wiFgc)

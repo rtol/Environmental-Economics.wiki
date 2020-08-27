@@ -132,6 +132,8 @@
 
 [Coasian bargaining over externalities (Richard Tol))](https://www.youtube.com/watch?v=53KlDZI-zt4)
 
+[Pigou taxes (Ed Spira)](https://www.youtube.com/watch?v=GzMcvmNE3z8)
+
 [Environmental taxes (Richard Tol)](https://www.youtube.com/watch?v=0ClqpmnBc9c)
 
 [Environmental subsidies (Richard Tol)[https://www.youtube.com/watch?v=KMcsuoPNtdc]
@@ -142,7 +144,11 @@
 
 [Tradable permits (Econ + Dal)](https://www.youtube.com/watch?v=F4w6xhtFJ_0)
 
-[Tradable permits (Jodi Beggs)](https://www.youtube.com/watch?v=o1TLlPOUE8o)
+[Tradable permits 1 (Jodi Beggs)](https://www.youtube.com/watch?v=o1TLlPOUE8o)
+
+[Tradable permits 2 (Jodi Beggs)](https://www.youtube.com/watch?v=oSe0xwsS32s)
+
+[Taxes v permits (Ed Spira)](https://www.youtube.com/watch?v=gWkJYlRek5k)
 
 ### Environment and development
 [Trade and the environment (Marginal Revolution University)](https://www.youtube.com/watch?v=qBfesOeYcGE)

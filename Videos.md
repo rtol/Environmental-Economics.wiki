@@ -48,6 +48,10 @@
 
 [Externalities and Pigou taxes (Richard Tol)](https://www.youtube.com/watch?v=XeaQDAtAIgE)
 
+[Public goods (Jodi Beggs)](https://www.youtube.com/watch?v=2TFbnqJXohE)
+
+[Public goods (Austin Boyle)](https://www.youtube.com/watch?v=Tiv5HBmcLac)
+
 [Public goods (Marginal Revolution University)](https://www.youtube.com/watch?v=hA2z-X31IvI)
 
 [Public goods (Nick Huntington-Klein)](https://www.youtube.com/watch?v=gWnLI187a_A)
@@ -147,6 +151,8 @@
 [Tradable permits 1 (Jodi Beggs)](https://www.youtube.com/watch?v=o1TLlPOUE8o)
 
 [Tradable permits 2 (Jodi Beggs)](https://www.youtube.com/watch?v=oSe0xwsS32s)
+
+[Tradable permits 3 (Jodi Beggs)](https://www.youtube.com/watch?v=klV5kolp69Q)
 
 [Taxes v permits (Ed Spira)](https://www.youtube.com/watch?v=gWkJYlRek5k)
 

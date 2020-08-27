@@ -134,6 +134,8 @@
 
 [Environmental taxes (Richard Tol)](https://www.youtube.com/watch?v=0ClqpmnBc9c)
 
+[Environmental subsidies (Richard Tol)[https://www.youtube.com/watch?v=KMcsuoPNtdc]
+
 [Tradable permits (Marginal Revolution University)](https://www.youtube.com/watch?v=9tUb3MDrgEc)
 
 [Tradable permits, continued (Marginal Revolution University)](https://www.youtube.com/watch?v=oAuPT_wiFgc)

@@ -140,6 +140,10 @@
 
 [Tradable permits, continued (Marginal Revolution University)](https://www.youtube.com/watch?v=oAuPT_wiFgc)
 
+[Tradable permits (Econ + Dal)](https://www.youtube.com/watch?v=F4w6xhtFJ_0)
+
+[Tradable permits (Jodi Beggs)](https://www.youtube.com/watch?v=o1TLlPOUE8o)
+
 ### Environment and development
 [Trade and the environment (Marginal Revolution University)](https://www.youtube.com/watch?v=qBfesOeYcGE)
 

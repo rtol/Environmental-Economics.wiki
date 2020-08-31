@@ -159,11 +159,13 @@
 [Comparing policy instruments (Richard Tol)](https://www.youtube.com/watch?v=LNYq1XnD3KE)
 
 ### Environment and development
-[Trade and the environment (Marginal Revolution University)](https://www.youtube.com/watch?v=qBfesOeYcGE)
-
 [Measuring productivity growth (Richard Tol)](https://www.youtube.com/watch?v=9Zih5XaN0Oc)
 
 [Environmental Kuznets Curve (Richard Tol)](https://www.youtube.com/watch?v=hWJRwC4i8Z4)
+
+[Trade and the EKC (Richard Tol)](https://www.youtube.com/watch?v=PiCB3wsAE5Q)
+
+[Trade and the environment (Marginal Revolution University)](https://www.youtube.com/watch?v=qBfesOeYcGE)
 
 ## Lecture recordings
 [Richard Tol: 11 lectures on environmental economics](https://www.youtube.com/watch?v=zUBH1DdRPb8&list=PLvvJAlifjaMY1Woq0qRdkIGXJPKIKRMxb)

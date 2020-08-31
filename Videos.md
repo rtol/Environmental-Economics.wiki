@@ -163,5 +163,7 @@
 
 [Measuring productivity growth (Richard Tol)](https://www.youtube.com/watch?v=9Zih5XaN0Oc)
 
+[Environmental Kuznets Curve (Richard Tol)](https://www.youtube.com/watch?v=hWJRwC4i8Z4)
+
 ## Lecture recordings
 [Richard Tol: 11 lectures on environmental economics](https://www.youtube.com/watch?v=zUBH1DdRPb8&list=PLvvJAlifjaMY1Woq0qRdkIGXJPKIKRMxb)

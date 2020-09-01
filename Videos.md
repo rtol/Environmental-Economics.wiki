@@ -167,5 +167,7 @@
 
 [Trade and the environment (Marginal Revolution University)](https://www.youtube.com/watch?v=qBfesOeYcGE)
 
+[Policy implications of the EKC (Richard Tol)](https://www.youtube.com/watch?v=_HrWIfkhO9M)
+
 ## Lecture recordings
 [Richard Tol: 11 lectures on environmental economics](https://www.youtube.com/watch?v=zUBH1DdRPb8&list=PLvvJAlifjaMY1Woq0qRdkIGXJPKIKRMxb)

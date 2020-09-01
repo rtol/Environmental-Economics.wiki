@@ -169,5 +169,7 @@
 
 [Policy implications of the EKC (Richard Tol)](https://www.youtube.com/watch?v=_HrWIfkhO9M)
 
+[Environmental justice (Richard Tol)](https://www.youtube.com/watch?v=A1QUUCfqQIo)
+
 ## Lecture recordings
 [Richard Tol: 11 lectures on environmental economics](https://www.youtube.com/watch?v=zUBH1DdRPb8&list=PLvvJAlifjaMY1Woq0qRdkIGXJPKIKRMxb)

@@ -169,6 +169,8 @@
 
 [Policy implications of the EKC (Richard Tol)](https://www.youtube.com/watch?v=_HrWIfkhO9M)
 
+[Introduction to environmental justice (Tyrone Hayes)](https://www.youtube.com/watch?v=Hu0IXMTFY9Q)
+
 [Environmental justice (Richard Tol)](https://www.youtube.com/watch?v=A1QUUCfqQIo)
 
 [Environmental justice (Grist)](https://www.youtube.com/watch?v=dREtXUij6_c)

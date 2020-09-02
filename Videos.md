@@ -171,5 +171,7 @@
 
 [Environmental justice (Richard Tol)](https://www.youtube.com/watch?v=A1QUUCfqQIo)
 
+[Environmental justice (Grist)](https://www.youtube.com/watch?v=dREtXUij6_c)
+
 ## Lecture recordings
 [Richard Tol: 11 lectures on environmental economics](https://www.youtube.com/watch?v=zUBH1DdRPb8&list=PLvvJAlifjaMY1Woq0qRdkIGXJPKIKRMxb)

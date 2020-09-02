@@ -176,6 +176,8 @@
 [Environmental justice (Grist)](https://www.youtube.com/watch?v=dREtXUij6_c)
 
 ### Environmental accounting
+[GDP and its discontents (Richard Tol)](https://www.youtube.com/watch?v=lROkeJHfqWo)
+
 [Ecological footprint (Mathis Wackernagel)](https://www.youtube.com/watch?v=3M29BY86bP4)
 
 ## Lecture recordings

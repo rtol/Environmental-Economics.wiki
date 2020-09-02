@@ -180,6 +180,8 @@
 
 [Environmental domestic product in theory (Richard Tol)](https://www.youtube.com/watch?v=M0rCEIAeLBg)
 
+[Environmental domestic product in practice (Richard Tol)](https://www.youtube.com/watch?v=u3Qx1Ud3Q28)
+
 [Ecological footprint (Mathis Wackernagel)](https://www.youtube.com/watch?v=3M29BY86bP4)
 
 ## Lecture recordings

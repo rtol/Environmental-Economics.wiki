@@ -186,5 +186,7 @@
 
 [Ecological footprint (Mathis Wackernagel)](https://www.youtube.com/watch?v=3M29BY86bP4)
 
+[Ecological footprint (Richard Tol)](https://www.youtube.com/watch?v=EIFbjogQLnI)
+
 ## Lecture recordings
 [Richard Tol: 11 lectures on environmental economics](https://www.youtube.com/watch?v=zUBH1DdRPb8&list=PLvvJAlifjaMY1Woq0qRdkIGXJPKIKRMxb)

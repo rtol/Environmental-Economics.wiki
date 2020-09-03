@@ -140,7 +140,7 @@
 
 [Environmental taxes (Richard Tol)](https://www.youtube.com/watch?v=0ClqpmnBc9c)
 
-[Environmental subsidies (Richard Tol)[https://www.youtube.com/watch?v=KMcsuoPNtdc]
+[Environmental subsidies (Richard Tol)](https://www.youtube.com/watch?v=KMcsuoPNtdc)
 
 [Tradable permits (Marginal Revolution University)](https://www.youtube.com/watch?v=9tUb3MDrgEc)
 
@@ -181,6 +181,8 @@
 [Environmental domestic product in theory (Richard Tol)](https://www.youtube.com/watch?v=M0rCEIAeLBg)
 
 [Environmental domestic product in practice (Richard Tol)](https://www.youtube.com/watch?v=u3Qx1Ud3Q28)
+
+[Genuine savings (Richard Tol)](https://www.youtube.com/watch?v=FRtCako16vE)
 
 [Ecological footprint (Mathis Wackernagel)](https://www.youtube.com/watch?v=3M29BY86bP4)
 

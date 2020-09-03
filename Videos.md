@@ -188,5 +188,7 @@
 
 [Ecological footprint (Richard Tol)](https://www.youtube.com/watch?v=EIFbjogQLnI)
 
+[Corporate accounting (Richard Tol)](https://www.youtube.com/watch?v=epBP1YECmMo)
+
 ## Lecture recordings
 [Richard Tol: 11 lectures on environmental economics](https://www.youtube.com/watch?v=zUBH1DdRPb8&list=PLvvJAlifjaMY1Woq0qRdkIGXJPKIKRMxb)

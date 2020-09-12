@@ -154,6 +154,8 @@
 
 [Tradable permits 3 (Jodi Beggs)](https://www.youtube.com/watch?v=klV5kolp69Q)
 
+[Tradable permits (Richard Tol)](https://www.youtube.com/watch?v=hEFprzoPTMA)
+
 [Taxes v permits (Ed Spira)](https://www.youtube.com/watch?v=gWkJYlRek5k)
 
 [Comparing policy instruments (Richard Tol)](https://www.youtube.com/watch?v=LNYq1XnD3KE)

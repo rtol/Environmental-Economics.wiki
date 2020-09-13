@@ -158,6 +158,8 @@
 
 [Taxes v permits (Ed Spira)](https://www.youtube.com/watch?v=gWkJYlRek5k)
 
+[Taxes v permits (Richard Tol)](https://www.youtube.com/watch?v=rokJ5Ke-YWw)
+
 [Comparing policy instruments (Richard Tol)](https://www.youtube.com/watch?v=LNYq1XnD3KE)
 
 ### Environment and development

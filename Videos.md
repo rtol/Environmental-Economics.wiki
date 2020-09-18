@@ -132,6 +132,8 @@
 
 [Voluntary agreements (Richard Tol)](https://www.youtube.com/watch?v=KWkZSxNV_Cs)
 
+[Intro to market-based instruments (Catie Hausman)](https://www.youtube.com/watch?v=xxtElseSkZM)
+
 [Coase Theorem (Marginal Revolution University)](https://www.youtube.com/watch?v=00HPak2RLlQ)
 
 [Coasian bargaining over externalities (Richard Tol))](https://www.youtube.com/watch?v=53KlDZI-zt4)

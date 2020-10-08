@@ -8,4 +8,6 @@
 
 [Hedonic pricing of views in Beijing and Shanghai (Yongling Zhang)](https://figshare.com/articles/Hedonic_price_model_dataframe_in_Beijing_and_Shanghai_2015_/7823975/1)
 
+[Hedonic pricing of school quality (DeCock)](https://cran.r-project.org/web/packages/AmesHousing/index.html)
+
 [Assessed land values and characteristics for New York (NYC)](https://www1.nyc.gov/site/planning/data-maps/open-data.page#lion)

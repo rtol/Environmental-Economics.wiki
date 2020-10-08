@@ -10,4 +10,6 @@
 
 [Hedonic pricing of school quality (DeCock)](https://cran.r-project.org/web/packages/AmesHousing/index.html)
 
+[Revealed and stated preferences for water quality in Albemarle-Pamlico Sounds (John Whitehead)](https://www.sciencedirect.com/science/article/pii/S2352340915000086?via%3Dihub)
+
 [Assessed land values and characteristics for New York (NYC)](https://www1.nyc.gov/site/planning/data-maps/open-data.page#lion)

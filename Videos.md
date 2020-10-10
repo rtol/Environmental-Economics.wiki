@@ -70,7 +70,7 @@
 
 [Precautionary principle (Andrew Maynard)](https://www.youtube.com/watch?v=3RC7EGDtOYM)
 
-[Cost-benefit analysis (Econ+Dal)](https://www.youtube.com/watch?v=Su81VxqNklY)
+[Cost-benefit analysis (Virang Dal)](https://www.youtube.com/watch?v=Su81VxqNklY)
 
 ### Valuation
 [History of value (Richard Tol)](https://www.youtube.com/watch?v=FQQLLOGhCpw)

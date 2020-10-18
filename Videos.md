@@ -122,7 +122,9 @@
 [Contingent choice (Conservation Strategy Fund)](https://www.youtube.com/watch?v=txScPIsxyCM)
 
 [Valuing carbon offsets (Richard Tol)](https://www.youtube.com/watch?v=mSyKCm2_rzY)
+
 [Benefit transfer (Richard Tol)](https://www.youtube.com/watch?v=Wn3Zm2hMNwc)
+
 [WTP v WTAC (Richard Tol)](https://www.youtube.com/watch?v=yyvu7ObJt_U)
 
 ### Policy instruments

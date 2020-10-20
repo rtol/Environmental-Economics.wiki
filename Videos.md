@@ -200,5 +200,24 @@
 
 [Corporate accounting (Richard Tol)](https://www.youtube.com/watch?v=epBP1YECmMo)
 
+###Costs of greenhouse gas emission reduction
+[Sources of greenhouse gas emissions (Richard Tol)](https://www.youtube.com/watch?v=M3pjsyIgSzQ)
+
+[Kaya Identity (Richard Tol)](https://www.youtube.com/watch?v=F1x2LLWsTu8)
+
+[Options for emission reduction (Richard Tol)](https://www.youtube.com/watch?v=HFl08RLH2lo)
+
+[Saving energy (Richard Tol)](https://www.youtube.com/watch?v=IrFJvqp_9dA)
+
+[Switching fuel (Richard Tol)](https://www.youtube.com/watch?v=ijCoTxMmIqU)
+
+[Carbon capture and storage and geoengineering (Richard Tol)](https://www.youtube.com/watch?v=dlNY98q0980)
+
+[Modelling the costs of greenhouse gas emission reduction (Richard Tol)](https://www.youtube.com/watch?v=2FCjEUEl8mw)
+
+[The impact of policy on abatement costs (Richard Tol)](https://www.youtube.com/watch?v=AENsbC_HrvQ)
+
+[The double dividend (Richard Tol)](https://www.youtube.com/watch?v=D5cjOIqqi3Y)
+
 ## Lecture recordings
 [Richard Tol: 11 lectures on environmental economics](https://www.youtube.com/watch?v=zUBH1DdRPb8&list=PLvvJAlifjaMY1Woq0qRdkIGXJPKIKRMxb)

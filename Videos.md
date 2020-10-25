@@ -219,5 +219,33 @@
 
 [The double dividend (Richard Tol)](https://www.youtube.com/watch?v=D5cjOIqqi3Y)
 
+## Impacts of climate change
+
+[Impacts of climate change (Richard Tol)](https://www.youtube.com/watch?v=hjlO8h9l5uk)
+
+[Impacts and adaptation (Richard Tol)](https://www.youtube.com/watch?v=voD4P49SPto)
+
+[How to adapt to climate change (Richard Tol)](https://www.youtube.com/watch?v=pMihVcWB7pE)
+
+[Who should adapt to climate change (Richard Tol)](https://www.youtube.com/watch?v=8JARxUxa9dY)
+
+[Why estimate the economic value of climate change (Richard Tol)](https://www.youtube.com/watch?v=-sj2dyN7igM)
+
+[Methods for estimating the economic impact of climate change (Richard Tol)](https://www.youtube.com/watch?v=nLaZgNiD8Zg)
+
+[Estimates of the economic impact of climate change (Richard Tol)](https://www.youtube.com/watch?v=2tPtRVBct0I)
+
+[Weather shocks and climate change (Richard Tol)](https://www.youtube.com/watch?v=8u5QxqnbrIE)
+
+[Social cost of carbon (Richard Tol)](https://www.youtube.com/watch?v=0EAPcIzqNg4)
+
+[Distribution of the impacts of climate change (Richard Tol)](https://www.youtube.com/watch?v=-HVQ8vvuuDA)
+
+[The Schelling Conjecture (Richard Tol)](https://www.youtube.com/watch?v=HA87dUJvicE)
+
+[The impact of climate change on economic growth (Richard Tol)](https://www.youtube.com/watch?v=Nbp-u2s68sY)
+
+[Climate and development (Richard Tol)](https://www.youtube.com/watch?v=RLPAPS-srno)
+
 ## Lecture recordings
 [Richard Tol: 11 lectures on environmental economics](https://www.youtube.com/watch?v=zUBH1DdRPb8&list=PLvvJAlifjaMY1Woq0qRdkIGXJPKIKRMxb)

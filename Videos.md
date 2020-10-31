@@ -252,5 +252,23 @@
 
 [Optimal climate policy (Richard Tol)](https://www.youtube.com/watch?v=zI7n26xV_vA)
 
+[Secondary benefits (Richard Tol)](https://www.youtube.com/watch?v=2ZDDEraI0UI)
+
+[The Ramsey Rule (Richard Tol)](https://www.youtube.com/watch?v=pCElOaM8HZc)
+
+[Hyperbolic discounting (Richard Tol)](https://www.youtube.com/watch?v=OyYeDomwsHs)
+
+[Axiomatic discounting (Richard Tol)](https://www.youtube.com/watch?v=FB-05Y9gzGk)
+
+[Uncertainty, irreversibility and learning (Richard Tol)](https://www.youtube.com/watch?v=GI8k7KKCSMI)
+
+[Certainty equivalents (Richard Tol)](https://www.youtube.com/watch?v=vmf5ruzTVZw)
+
+[The Dismal Theorem (Richard Tol)](https://www.youtube.com/watch?v=K9emrJhk1jU)
+
+[Equity weights (Richard Tol)](https://www.youtube.com/watch?v=DllhuB87Dz4)
+
+[Ethics and climate policy (Richard Tol)](https://www.youtube.com/watch?v=AdqgnYO_MyY)
+
 ## Lecture recordings
 [Richard Tol: 11 lectures on environmental economics](https://www.youtube.com/watch?v=zUBH1DdRPb8&list=PLvvJAlifjaMY1Woq0qRdkIGXJPKIKRMxb)

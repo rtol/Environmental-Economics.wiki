@@ -247,5 +247,10 @@
 
 [Climate and development (Richard Tol)](https://www.youtube.com/watch?v=RLPAPS-srno)
 
+## Climate policy
+[Internationally agreed climate targets (Richard Tol)](https://www.youtube.com/watch?v=8UUp7H5xKK4)
+
+[Optimal climate policy (Richard Tol)](https://www.youtube.com/watch?v=zI7n26xV_vA)
+
 ## Lecture recordings
 [Richard Tol: 11 lectures on environmental economics](https://www.youtube.com/watch?v=zUBH1DdRPb8&list=PLvvJAlifjaMY1Woq0qRdkIGXJPKIKRMxb)

@@ -270,5 +270,13 @@
 
 [Ethics and climate policy (Richard Tol)](https://www.youtube.com/watch?v=AdqgnYO_MyY)
 
+[International cooperation (Richard Tol)](https://www.youtube.com/watch?v=MdP2DDClZYM)
+
+[Coalition formation (Richard Tol)](https://www.youtube.com/watch?v=9J9gckQJ1ow)
+
+[International climate policy (Richard Tol)](https://www.youtube.com/watch?v=0mqPOMA2xIo)
+
+[Ozone hole and acid rain (Richard Tol)](https://www.youtube.com/watch?v=_XfrOb4oJa0)
+
 ## Lecture recordings
 [Richard Tol: 11 lectures on environmental economics](https://www.youtube.com/watch?v=zUBH1DdRPb8&list=PLvvJAlifjaMY1Woq0qRdkIGXJPKIKRMxb)

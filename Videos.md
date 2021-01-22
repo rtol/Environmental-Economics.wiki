@@ -162,11 +162,19 @@
 
 [Tradable permits (Richard Tol)](https://www.youtube.com/watch?v=hEFprzoPTMA)
 
+[Initial allocation of permits (Richard Tol)](https://www.youtube.com/watch?v=gNqbUrUMoBw)
+
 [Taxes v permits (Ed Spira)](https://www.youtube.com/watch?v=gWkJYlRek5k)
 
 [Taxes v permits (Richard Tol)](https://www.youtube.com/watch?v=rokJ5Ke-YWw)
 
 [Comparing policy instruments (Richard Tol)](https://www.youtube.com/watch?v=LNYq1XnD3KE)
+
+[Cap and trade around the world (Richard Tol)](https://www.youtube.com/watch?v=Wv6QvWCHumg)
+
+[EU Emissions Trading System (Richard Tol)](https://www.youtube.com/watch?v=vKii7i3_724)
+
+[Clean Development Mechanism (Richard Tol)](https://www.youtube.com/watch?v=E-GHWcRa4Qc)
 
 ### Environment and development
 [Measuring productivity growth (Richard Tol)](https://www.youtube.com/watch?v=9Zih5XaN0Oc)

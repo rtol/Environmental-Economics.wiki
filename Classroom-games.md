@@ -2,4 +2,4 @@
 
 The [paper river](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.580.7368&rep=rep1&type=pdf) game demonstrates externalities and the Coase Theorem.
 
-This [public goods game](http://veconlab.econ.virginia.edu/pg/pg.php) is customizable, does not require installation of software or server.
+This [public goods game](http://veconlab.econ.virginia.edu/pg/pg.php) is customizable, does not require installation of software or server. An [externalities game]{http://veconlab.econ.virginia.edu/we/we.php} by the same group.

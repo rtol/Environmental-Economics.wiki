@@ -1,4 +1,6 @@
-[Richard Tol's lecture notes](https://github.com/rtol/Environmental-Economics/blob/master/LectureNotes.pdf)
+Ivan Rudik's [master's course](https://github.com/irudik/aem6510).
+
+Richard Tol's [lecture notes](https://github.com/rtol/Environmental-Economics/blob/master/LectureNotes.pdf)
 
 Richard Tol's slides for 11x2 hour lecture at senior undergraduate level
 * [History](https://github.com/rtol/Environmental-Economics/blob/master/EE0%20History.pptx)
